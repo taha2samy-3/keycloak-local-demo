@@ -1,0 +1,13 @@
+{
+  "name": "keycloak-local-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency local Node.js demo for Keycloak OIDC Authorization Code + PKCE (S256) and live JWKS JWT verification.",
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server.mjs"
+  }
+}
